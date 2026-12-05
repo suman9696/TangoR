@@ -1,0 +1,1 @@
+{"name":"Independent Tango Recorder v3","env":{"BOT_TOKEN":{"required":true},"ADMIN_IDS":{"required":true},"DATABASE_URL":{"required":false},"TANGO_API_BASE":{"required":false},"TANGO_API_CLIENT_ID":{"required":false},"TANGO_OAUTH_AUTHORIZE_URL":{"required":false}},"formation":{"worker":{"quantity":1,"size":"basic"}},"buildpacks":[{"url":"heroku/python"}]}
